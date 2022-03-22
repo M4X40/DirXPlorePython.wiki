@@ -4,7 +4,7 @@ DirXPlore
 Python Directory and File managment at your keystrokes.
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-:Script Version:    1.1.0
+:Script Version:    1.1.5
 :Python Version:    3.10.2
 :Main Page:         https://github.com/M4X40/DirXPlore
 :Documentation:     https://github.com/M4X40/DirXPlore#readme
@@ -92,16 +92,27 @@ The F.I.S will look something like this::
 
 ``Note: The Created and Modified numbers will have offical date/time info soon.``
 
+Extraction
+----------
+
+This is new to 1.1.5, where if the file you are viewing (using the `F.I.S.`) is either a `.zip`, `.rar`, `.7z` or a `.gz`, you get a new [2] option. Selecting this will extract the contents of the zipped folder and give you progress updates as you go.
+
+Trying to use [2] on a non-zipped file will give you an error like this::
+
+    ERROR: Not a Zipped File: C:\Users\dirxp\Documents\NewText.txt
+
 Future Plans
 ============
 
 These future plans are in my reach, just need the motivation to get there:
- - MacOS version, complete with all features that the Windows version has.
- - Ubuntu version, with more advanced (less user-friendly) capabilities.
- - Built-In text editor, similar to VIM for linux.
- - Compressed Folder extractor, will work with .zip, .rar, .7z, .gz, and other formats.
- - Quick Access, like Windows
- - Tabs, or as close as i can get
- - Built-In console/IPY Window
- - File Similarity View, check if 2 or more files are similar or check if a string is in other files.
-
+ - [X] MacOS version, complete with all features that the Windows version has.
+ - [X] Ubuntu version, with more advanced (less user-friendly) capabilities.
+ - [X] Built-In text editor, similar to VIM for linux.
+ - [-] Compressed Folder extractor, will work with .zip, .rar, .7z, .gz, and other formats.
+ - [X] Quick Access, like Windows
+ - [X] Tabs, or as close as i can get
+ - [X] Built-In console/IPY Window
+ - [X] File Similarity View, check if 2 or more files are similar or check if a string is in other files.
+ ``[X] Not Working On It``
+ ``[-] Being Worked On``
+ ``[+] Done and Implemented``
