@@ -1,6 +1,6 @@
 **DirXPlore** is a Python script that will (eventually) be capable of replacing the modern File Explorer on windows, and someday, MacOS's Finder.
 
-This currently is **WINDOWS ONLY**, with some plans for a MacOS version later.
+This currently is **WINDOWS 8.1+ ONLY**, with some plans for a MacOS version later.
 
 .. contents::
 
@@ -100,6 +100,7 @@ These future plans are in my reach, just need the motivation to get there:
  - [X] Tabs, or as close as i can get
  - [-] Built-In console/IPY Window
  - [X] File Similarity View, check if 2 or more files are similar or check if a string is in other files.
+ - [X] Windows 7 Compatible version.
  ``[X] Not Working On It``
  ``[-] Being Worked On``
  ``[+] Done and Implemented``
