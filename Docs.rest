@@ -104,6 +104,7 @@ Currently Being Worked On
 -------------------------
  
  - [-] MacOS version, complete with all features that the Windows version has.
+ - [-] Built-In console/IPY Window
 
 Not in progress
 ---------------
@@ -111,6 +112,5 @@ Not in progress
  - [X] Ubuntu version, with more advanced (less user-friendly) capabilities.
  - [X] Quick Access, like Windows
  - [X] Tabs, or as close as i can get
- - [X] Built-In console/IPY Window
  - [X] File Similarity View, check if 2 or more files are similar or check if a string is in other files.
  - [X] Windows 7 Compatible version.
