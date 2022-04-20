@@ -44,6 +44,11 @@ This lets you view the Files/Subfolders of the Current Directory. These are inde
 
 Type Directory allows you to change to a specific directory, without having to navigate much. As of now, you are required to input the full path, and not the local path, of the directory.
 
+[3] Console Here
+----------------
+
+This is new to 1.3.0. This will open up a Python Console with error reporting built in. You can run any python command and ``probably`` mess with the script itself.
+
 Content Viewing
 ===============
 
@@ -89,6 +94,12 @@ Text Editor
 
 This is new to 1.2.0, where if the file you are viewing (using the F.I.S.) is a text or script file, you get a new [2] option. Selecting this will open a new window to edit the text.
 
+Run File Here
+-------------
+
+This is new to 1.3.0, Same as the ``Console Here`` function in the Main Menu, but is solely used for running python scripts.
+When the selected script is terminated, you will get the ``Press any key to continue...`` prompt, and DirXPlore will continue to run as normal.
+
 Future Plans
 ============
 
@@ -99,12 +110,12 @@ Completed Projects
 
  - [+] Built-In text editor, similar to VIM for linux.
  - [+] Compressed Folder extractor, will work with .zip, .rar, .7z, .gz, and other formats.
+ - [+] Built-In console/IPY Window
 
 Currently Being Worked On
 -------------------------
  
  - [-] MacOS version, complete with all features that the Windows version has.
- - [-] Built-In console/IPY Window
 
 Not in progress
 ---------------
