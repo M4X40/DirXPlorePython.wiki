@@ -111,6 +111,7 @@ Completed Projects
  - [+] Built-In text editor, similar to VIM for linux.
  - [+] Compressed Folder extractor, will work with .zip, .rar, .7z, .gz, and other formats.
  - [+] Built-In console/IPY Window
+ - [+] Windows 7 (colorless) Compatible version.
 
 Currently Being Worked On
 -------------------------
@@ -124,4 +125,3 @@ Not in progress
  - [X] Quick Access, like Windows
  - [X] Tabs, or as close as i can get
  - [X] File Similarity View, check if 2 or more files are similar or check if a string is in other files.
- - [X] Windows 7 Compatible version.
