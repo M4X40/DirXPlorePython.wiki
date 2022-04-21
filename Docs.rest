@@ -1,4 +1,4 @@
-**DirXPlore** is a Python script that will (eventually) be capable of replacing the modern File Explorer on windows, and someday, MacOS's Finder.
+**DirXPlore** is a Python script that acts as a terminal version for Windows File Explorer.
 
 This currently is **WINDOWS 7+ ONLY**, with some plans for a MacOS & Ubuntu version later.
 
