@@ -117,6 +117,7 @@ Currently Being Worked On
 -------------------------
  
  - [-] MacOS version, complete with all features that the Windows version has.
+ - [-] Tabs (`shhh <https://user-images.githubusercontent.com/63986908/173249195-087ee37a-f5d7-450b-8c74-5bd4c69d03f5.png>`_)
 
 Not in progress
 ---------------
